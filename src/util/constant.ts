@@ -29,39 +29,39 @@ const constants = {
   },
   groom: {
     name: '서동원',
-    bank: '신한은행',
-    account: '110-365755096',
-    tel: '01084484346'
+    bank: '은행',
+    account: '-',
+    tel: '01000000000'
   } as IPergson,
   groomDad: {
     name: '서경석',
-    bank: '우리은행',
-    account: '1002-445-937472',
-    tel: '01076610247'
+    bank: '은행',
+    account: '-',
+    tel: '01000000000'
   } as IPergson,
   groomMom: {
     name: '이영숙',
-    bank: '농협',
-    account: '130049-52-132810',
-    tel: '01083394346'
+    bank: '은행',
+    account: '-',
+    tel: '01000000000'
   } as IPergson,
   bride: {
     name: '김예은',
-    bank: 'IBK기업은행',
-    account: '23311120501017',
-    tel: '01051031952'
+    bank: '은행',
+    account: '-',
+    tel: '01000000000'
   } as IPergson,
   brideDad: {
     name: '김정식',
-    bank: '국민은행',
-    account: '816-240204-585',
-    tel: '01037415730'
+    bank: '은행',
+    account: '-',
+    tel: '01000000000'
   } as IPergson,
   brideMom: {
     name: '박은희',
-    bank: '국민은행',
-    account: '720502-01-100520',
-    tel: '01063241952'
+    bank: '은행',
+    account: '-',
+    tel: '01000000000'
   } as IPergson
 };
 
